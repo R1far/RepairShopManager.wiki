@@ -36,7 +36,7 @@
 *   **Поиск:** Позволяет найти заказ по имени клиента или устройству.
 
 <div align="center">
-<img width="300" height="700" alt="image" src="https://github.com/user-attachments/assets/a9eac9c8-d3ea-4cd6-b863-470cd92308db" />
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/6bbf0fda-973a-4d1e-834b-a77864f8752a" />
 
 Рисунок 3 - Экран заказов
 </div>
@@ -60,7 +60,7 @@
 *   Можно изменить существующие описания.
 
 <div align="center">
-<img width="300" height="700" alt="image" src="https://github.com/user-attachments/assets/69ec2251-3d0f-4be1-b0ce-e542c35af1d2" />
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/e382ba02-5da1-40cd-99e6-4c816861c394" />
 
 Рисунок 5 - Экран редактирования
 </div>
@@ -71,7 +71,7 @@
 *   **Поиск:** Быстрый фильтр по названию или артикулу.
 
 <div align="center">
-<img width="300" height="700" alt="image" src="https://github.com/user-attachments/assets/a08185c2-c3ff-4490-8021-221c1ed1be53" />
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/218af7a7-51fd-44e8-92c0-278415f58b29" />
 
 Рисунок 6 - Экран склада
 </div>
@@ -81,7 +81,7 @@
 *   **Редактировать/Пополнить:** Нажмите на товар, чтобы изменить цену или оформить приход новой партии.
 
 <div align="center">
-<img width="300" height="700" alt="image" src="https://github.com/user-attachments/assets/f70d9c08-22bb-4801-97f7-0376775e7db1" />
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/db885c0f-bcd8-4b08-837f-08e7de06a959" />
 
 Рисунок 7 - Экран редактирования запчасти
 </div>
